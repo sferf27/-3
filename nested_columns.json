@@ -1,0 +1,43 @@
+{
+  "id":{
+    "0":1,
+    "1":2,
+    "2":3
+  },
+  "name":{
+    "0":"Ivan Petrov",
+    "1":"Anna Smirnova",
+    "2":"Pavel Ivanov"
+  },
+  "skills":{
+    "0":[
+      "Python",
+      "SQL",
+      "Pandas"
+    ],
+    "1":[
+      "Excel",
+      "Power BI"
+    ],
+    "2":[
+      "Python",
+      "Docker",
+      "Airflow",
+      "Spark"
+    ]
+  },
+  "profile":{
+    "0":{
+      "city":"Moscow",
+      "level":"Middle"
+    },
+    "1":{
+      "city":"Kazan",
+      "level":"Junior"
+    },
+    "2":{
+      "city":"Saint Petersburg",
+      "level":"Senior"
+    }
+  }
+}

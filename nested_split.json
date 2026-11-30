@@ -1,0 +1,54 @@
+{
+  "columns":[
+    "id",
+    "name",
+    "skills",
+    "profile"
+  ],
+  "index":[
+    0,
+    1,
+    2
+  ],
+  "data":[
+    [
+      1,
+      "Ivan Petrov",
+      [
+        "Python",
+        "SQL",
+        "Pandas"
+      ],
+      {
+        "city":"Moscow",
+        "level":"Middle"
+      }
+    ],
+    [
+      2,
+      "Anna Smirnova",
+      [
+        "Excel",
+        "Power BI"
+      ],
+      {
+        "city":"Kazan",
+        "level":"Junior"
+      }
+    ],
+    [
+      3,
+      "Pavel Ivanov",
+      [
+        "Python",
+        "Docker",
+        "Airflow",
+        "Spark"
+      ],
+      {
+        "city":"Saint Petersburg",
+        "level":"Senior"
+      }
+    ]
+  ]
+}

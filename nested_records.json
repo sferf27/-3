@@ -1,0 +1,41 @@
+[
+  {
+    "id":1,
+    "name":"Ivan Petrov",
+    "skills":[
+      "Python",
+      "SQL",
+      "Pandas"
+    ],
+    "profile":{
+      "city":"Moscow",
+      "level":"Middle"
+    }
+  },
+  {
+    "id":2,
+    "name":"Anna Smirnova",
+    "skills":[
+      "Excel",
+      "Power BI"
+    ],
+    "profile":{
+      "city":"Kazan",
+      "level":"Junior"
+    }
+  },
+  {
+    "id":3,
+    "name":"Pavel Ivanov",
+    "skills":[
+      "Python",
+      "Docker",
+      "Airflow",
+      "Spark"
+    ],
+    "profile":{
+      "city":"Saint Petersburg",
+      "level":"Senior"
+    }
+  }
+]
